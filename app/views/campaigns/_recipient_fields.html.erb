@@ -1,0 +1,20 @@
+<div class="grid grid-cols-12 gap-3 items-start" data-nested-form-target="row">
+  <div class="col-span-5">
+    <%= form.text_field :name,
+          placeholder: "Jane Doe",
+          class: "block w-full rounded-lg border-slate-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" %>
+  </div>
+  <div class="col-span-6">
+    <%= form.email_field :email,
+          placeholder: "jane@example.com",
+          class: "block w-full rounded-lg border-slate-300 shadow-sm focus:border-indigo-500 focus:ring-indigo-500 sm:text-sm" %>
+  </div>
+  <div class="col-span-1 flex justify-end pt-1.5">
+    <%= form.hidden_field :_destroy %>
+    <button type="button" data-action="nested-form#remove"
+            class="grid h-8 w-8 place-items-center rounded-lg text-slate-400 hover:bg-rose-50 hover:text-rose-600"
+            aria-label="Remove recipient">
+      &times;
+    </button>
+  </div>
+</div>
