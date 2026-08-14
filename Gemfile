@@ -68,6 +68,6 @@ group :test do
   # System testing with a real browser [https://github.com/teamcapybara/capybara]
   gem "capybara"
   # Newer selenium uses Ruby 3.4 syntax; pin to the last 3.3-compatible line.
-  gem "selenium-webdriver", "~> 4.27.0"
+  gem "selenium-webdriver", "~> 4.47.0"
 end
 
